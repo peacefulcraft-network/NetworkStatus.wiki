@@ -1,6 +1,8 @@
 ## About ##
 The PeacefulCraft Network / NetworkStatus Project is used to provide public-facing, real time monitoring of our network infrastructure. Still in development, the webapp is written in PHP and outputs JSON data that can be retrieved with an HTTP GET request and parsed for use in nearly any application.
 
+**This application is still very much in the alpha development stages. If something is confusing or looks like it's missing, it probably is.**
+
 ***
 
 ## How it Works ##
