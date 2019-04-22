@@ -6,7 +6,7 @@ The PeacefulCraft Network / NetworkStatus Project is used to provide public-faci
 ## How it Works ##
 The network monitor is broken into two primary components. 
 
-**Neither** `endpoints.json` **or** `endpoints_results.json` **are included in the repository as they contain sensitive IP information about our network. Templates can be found below though.** 
+Sample `endpoints.json` and `endpoints_result.json` files can be found in `/example`.
 
 The "backend" is written in PHP and is meant to be called periodically to execute the configured tests on network components. `/cron` houses all the backend files and `/cron/runcheck.php` is the main script. The `endpoints.json` file is read in and parsed by `runcheck.php`, the applicable tests are scheduled and executed, with the results finally being placed under `/web/template/endpoints_result.json`.
 
